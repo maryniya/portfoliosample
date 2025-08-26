@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mary Niya — RF • Antennas • AI</title>
+  <meta name="description" content="RF/antenna engineer & master's student building AI‑augmented RF systems. Portfolio of projects, papers, and demos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1020; --card:#121a30; --muted:#8aa0c6; --text:#e7eefc; --accent:#6ee7ff; --accent2:#9effa1;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0a0f1d,#0d1430 40%,#0a0f1d);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto;line-height:1.5}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{opacity:.9;text-decoration:underline}
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    header{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .brand{display:flex;gap:14px;align-items:center}
+    .avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#0b1020;font-weight:800}
+    nav a{margin-left:18px}
+    .hero{margin:36px 0 18px;padding:28px;border:1px solid #203057;border-radius:18px;background:linear-gradient(180deg,#0e1730,#0a1026)}
+    h1{font-size:clamp(26px,4.2vw,40px);margin:0 0 8px}
+    .subtitle{color:var(--muted)}
+    .cta{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:12px;border:1px solid #29406a;background:#122042;color:var(--text);display:inline-flex;align-items:center;gap:8px}
+    .btn.primary{background:linear-gradient(135deg,#1d4ed8,#06b6d4);border:none}
+    section{margin:36px 0}
+    h2{font-size:22px;margin:0 0 12px}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+    .card{grid-column:span 12;background:var(--card);border:1px solid #213257;border-radius:16px;padding:16px}
+    @media(min-width:720px){.card.half{grid-column:span 6}}
+    .pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#0e203e;border:1px solid #29406a;color:var(--accent);font-size:12px;margin-right:6px}
+    .muted{color:var(--muted)}
+    footer{margin:48px 0 12px;color:#94a3b8;font-size:14px;text-align:center}
+    /* simple code block */
+    pre{background:#0b142a;border:1px solid #203057;border-radius:12px;padding:12px;overflow:auto}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">MN</div>
+        <div>
+          <div style="font-weight:800">Mary Niya</div>
+          <div class="muted">RF • Antennas • Radar • AI</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#talks">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <h1>Building AI‑augmented RF systems — from antennas and VNAs to radar signal intelligence.</h1>
+      <p class="subtitle">M.S. ECE @ UIC • RF/microwave design • ADS & VNAs • ML for optimization, surrogate EM models, and radar perception.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See Projects</a>
+        <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Download Résumé (PDF)</a>
+        <a class="btn" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <article class="card half">
+          <h3>Polarization‑Based Barcode Scanner</h3>
+          <p class="muted">ESP32 + photodiode + laser + polarizers; Python/MATLAB modeling of surface reflection & polarization response.</p>
+          <p>
+            <span class="pill">ESP32</span><span class="pill">Python</span><span class="pill">MATLAB</span><span class="pill">Optics/EM</span>
+          </p>
+          <p>Designed servo‑scanning optics, firmware for acquisition, and analytics to improve SNR under varied surfaces/lighting.</p>
+          <p><a href="#">Code</a> · <a href="#">Report</a> · <a href="#">Demo</a></p>
+        </article>
+        <article class="card half">
+          <h3>LNA Design in ADS with Smith Chart Matching</h3>
+          <p class="muted">Noise figure, stability circles, input/output matching, IP3, and time‑domain verification.</p>
+          <p><span class="pill">ADS</span><span class="pill">VNA</span><span class="pill">Smith Chart</span></p>
+          <p>Implemented workflow: device biasing → stability → NF optimization → Γ matching; validated with VNA S‑parameters.</p>
+          <p><a href="#">Slides</a> · <a href="#">S‑param data</a></p>
+        </article>
+        <article class="card half">
+          <h3>AI‑Assisted Adaptive Match for RF Amplifiers</h3>
+          <p class="muted">Real‑time prediction of optimal tuner settings from sensor features (S11/S21, temp, power) via lightweight ML.</p>
+          <p><span class="pill">Python</span><span class="pill">scikit‑learn</span><span class="pill">Hardware‑in‑the‑loop</span></p>
+          <p>Built surrogate model to replace slow EM sweeps; achieved near‑optimal match with millisecond recommendations.</p>
+        </article>
+        <article class="card half">
+          <h3>Radar Sensing: Range‑Doppler + Deep Learning</h3>
+          <p class="muted">Processing FMCW data cubes for classification & tracking; fusing camera + radar for robust perception.</p>
+          <p><span class="pill">FMCW</span><span class="pill">CNN</span><span class="pill">Sensor Fusion</span></p>
+          <p>Generated range‑Doppler maps, trained CNN to separate targets from clutter; improved detection in low‑SNR.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="card">
+        <p><strong>RF/Antennas:</strong> VNAs, spectrum analyzers, S‑parameters, impedance matching, Smith charts, array/beamforming basics.</p>
+        <p><strong>Tools:</strong> Keysight ADS, MATLAB, Python, Altium, HFSS basics.</p>
+        <p><strong>ML/AI:</strong> scikit‑learn, PyTorch basics, surrogate modeling, optimization (GA/PSO), signal classification.</p>
+        <p><strong>Embedded/IoT:</strong> ESP32/ESP8266, Raspberry Pi, PWM/servo control, Flask/HTTP control.</p>
+      </div>
+    </section>
+
+    <section id="talks">
+      <h2>Publications & Talks</h2>
+      <div class="card">
+        <ul>
+          <li>Poster: <em>AI‑augmented impedance matching for RF amplifiers</em> (2025).</li>
+          <li>Demo: <em>Polarization‑aware scanner</em> — UIC lab showcase (2025).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>Email: <a href="mailto:mary@example.com">mary@example.com</a> · Location: Chicago, IL</p>
+        <p class="muted">Tip: Replace links above with your actual GitHub/LinkedIn and add a <code>resume.pdf</code> to the repo root.</p>
+        <details>
+          <summary>How this site is built</summary>
+          <p>Single <code>index.html</code> file, no build tools. Designed for GitHub Pages. Add images to an <code>assets/</code> folder if needed.</p>
+          <pre><code>Repo
+├── index.html
+├── resume.pdf (optional)
+└── assets/ (images, data)
+</code></pre>
+        </details>
+      </div>
+    </section>
+
+    <footer>© <span id="year"></span> Mary Niya — RF • Antennas • AI</footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
